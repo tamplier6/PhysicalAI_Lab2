@@ -1,0 +1,11 @@
+{
+  "data_origin": "simulated",
+  "experiment": "num_envs_2048",
+  "checkpoint": "no_checkpoint_generated",
+  "episodes": 10,
+  "successes": 7,
+  "grasps": 8,
+  "success_rate": 0.7,
+  "mean_episode_reward": 682.66,
+  "success_threshold_m": 0.05
+}

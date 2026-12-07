@@ -1,0 +1,10 @@
+{
+  "data_origin": "simulated_example_not_from_MuJoCo",
+  "experiment": "baseline",
+  "completed": false,
+  "hypothetical_duration_seconds": 1241,
+  "hypothetical_final_mean_reward": 1348.62,
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "checkpoint_files": []
+}

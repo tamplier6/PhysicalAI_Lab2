@@ -1,0 +1,11 @@
+{
+  "data_origin": "simulated_example_not_from_MuJoCo",
+  "experiment": "qpos_strong",
+  "checkpoint": "no_checkpoint_generated",
+  "episodes": 10,
+  "successes": 0,
+  "grasps": 1,
+  "success_rate": 0.0,
+  "mean_episode_reward": 112.18,
+  "success_threshold_m": 0.05
+}

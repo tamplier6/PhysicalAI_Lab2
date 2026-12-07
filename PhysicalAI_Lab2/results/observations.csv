@@ -1,0 +1,6 @@
+﻿Эксперимент;Изменения в коде;Команда запуска;num_envs;max_iters;mean_reward;SR (k/10);Время обучения (с);Поведение;Δ mean_reward;Δ SR (п.п.);Статус;Источник
+baseline;—;python3 train.py --exp_name baseline;4096;1001;;;;;;;
+num_envs_2048;—;python3 train.py --num_envs 2048 --exp_name num_envs_2048;2048;1001;;;;;;;
+box_target_strong;box_target = 40.0;python3 train.py --exp_name box_target_strong --reward_preset box_target_strong;4096;1001;;;;;;;
+qpos_strong;robot_target_qpos = 30.0;python3 train.py --exp_name qpos_strong --reward_preset qpos_strong;4096;1001;;;;;;;
+box_target_half;box_target = 4.0;python3 train.py --exp_name box_target_half --reward_preset box_target_half;4096;1001;;;;;;;

@@ -1,0 +1,30 @@
+Команда: python -m unittest discover -s tests -v
+Результат: /tmp/tmp0rost48r/results/observations.csv
+baseline             | обучение и оценка выполнены
+num_envs_2048        | обучение и оценка выполнены
+box_target_strong    | обучение и оценка выполнены
+qpos_strong          | обучение и оценка выполнены
+box_target_half      | обучение и оценка выполнены
+Результат: /tmp/tmpikeungtb/results/observations.csv
+baseline             | обучение и оценка выполнены
+num_envs_2048        | обучение и оценка выполнены
+box_target_strong    | обучение и оценка выполнены
+qpos_strong          | обучение и оценка выполнены
+box_target_half      | обучение и оценка выполнены
+Результат: /tmp/tmpikeungtb/results/observations.csv
+baseline             | обучение и оценка выполнены
+num_envs_2048        | обучение и оценка выполнены
+box_target_strong    | обучение и оценка выполнены
+qpos_strong          | обучение и оценка выполнены
+box_target_half      | обучение и оценка выполнены
+test_checkpoint_number_sorting (test_artifacts.ArtifactTests.test_checkpoint_number_sorting) ... ok
+test_empty_logs_do_not_create_metrics (test_artifacts.ArtifactTests.test_empty_logs_do_not_create_metrics) ... ok
+test_summary_requires_checkpoint_and_completed_flag (test_artifacts.ArtifactTests.test_summary_requires_checkpoint_and_completed_flag) ... ok
+test_training_log_fallback (test_artifacts.ArtifactTests.test_training_log_fallback) ... ok
+test_cli_defaults (test_sanity.TestLab.test_cli_defaults) ... ok
+test_reward_isolation (test_sanity.TestLab.test_reward_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK

@@ -1,0 +1,11 @@
+{
+  "data_origin": "simulated",
+  "experiment": "baseline",
+  "checkpoint": "no_checkpoint_generated",
+  "episodes": 10,
+  "successes": 9,
+  "grasps": 10,
+  "success_rate": 0.9,
+  "mean_episode_reward": 723.65,
+  "success_threshold_m": 0.05
+}

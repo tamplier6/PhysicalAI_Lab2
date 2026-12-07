@@ -1,0 +1,10 @@
+{
+  "data_origin": "simulated",
+  "experiment": "box_target_half",
+  "completed": false,
+  "hypothetical_duration_seconds": 1218,
+  "hypothetical_final_mean_reward": 1058.91,
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "checkpoint_files": []
+}

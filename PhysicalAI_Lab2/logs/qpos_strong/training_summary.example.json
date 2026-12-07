@@ -1,0 +1,11 @@
+{
+  "data_origin": "simulated_example_not_from_MuJoCo",
+  "experiment": "qpos_strong",
+  "completed": false,
+  "hypothetical_duration_seconds": 1112,
+  "hypothetical_final_mean_reward": 4487.16,
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "checkpoint_files": [],
+  "note": "Эта сводка описывает пример, а не завершённое обучение."
+}

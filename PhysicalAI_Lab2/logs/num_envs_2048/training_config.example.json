@@ -1,0 +1,21 @@
+{
+  "data_origin": "simulated_example_not_from_MuJoCo",
+  "experiment": "num_envs_2048",
+  "environment": "PandaPickCube",
+  "policy_algorithm": "PPO (RSL-RL)",
+  "train_command": "python3 train.py --num_envs 2048 --exp_name num_envs_2048",
+  "device": "GPU CUDA (example only, no actual device allocated)",
+  "num_envs": 2048,
+  "max_iters": 1001,
+  "num_steps_per_env": 40,
+  "seed": 1,
+  "reward_preset": "baseline",
+  "reward_scales": {
+    "gripper_box": 4.0,
+    "box_target": 8.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.001,
+  "success_threshold_m": 0.05
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "static_verification_not_training",
+  "checked_at_utc": "2026-12-06T19:32:22.773370+00:00",
+  "python": "3.13.5",
+  "files_expected": 13,
+  "files_missing": [],
+  "tests_returncode": 0,
+  "passed": true,
+  "note": "Проверены файлы и модульные тесты"
+}

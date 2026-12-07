@@ -1,0 +1,476 @@
+================================================================================
+Эксперимент: box_target_half | среда: PandaPickCube | метод: PPO
+Команда (пример): python3 train.py --exp_name box_target_half --reward_preset box_target_half
+Параллельных сред: 4096 | итераций: 1001 | learning_rate: 0.001
+================================================================================
+--------------------------------------------------------------------------------
+Learning iteration    0 / 1001   |   elapsed:    0.00 s (MODEL)
+                           Mean reward: 222.37
+                   Mean episode length: 75.00
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0120
+                 Mean episode gripper_box: 0.0900
+           Mean episode robot_target_qpos: 0.3000
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration   20 / 1001   |   elapsed:   24.34 s (MODEL)
+                           Mean reward: 286.59
+                   Mean episode length: 80.99
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0196
+                 Mean episode gripper_box: 0.1056
+           Mean episode robot_target_qpos: 0.2982
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration   40 / 1001   |   elapsed:   48.67 s (MODEL)
+                           Mean reward: 340.01
+                   Mean episode length: 86.99
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0272
+                 Mean episode gripper_box: 0.1212
+           Mean episode robot_target_qpos: 0.2964
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration   60 / 1001   |   elapsed:   73.01 s (MODEL)
+                           Mean reward: 405.32
+                   Mean episode length: 92.98
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0348
+                 Mean episode gripper_box: 0.1368
+           Mean episode robot_target_qpos: 0.2946
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration   80 / 1001   |   elapsed:   97.34 s (MODEL)
+                           Mean reward: 448.18
+                   Mean episode length: 98.98
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0424
+                 Mean episode gripper_box: 0.1523
+           Mean episode robot_target_qpos: 0.2928
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  100 / 1001   |   elapsed:  121.68 s (MODEL)
+                           Mean reward: 501.87
+                   Mean episode length: 104.97
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0500
+                 Mean episode gripper_box: 0.1679
+           Mean episode robot_target_qpos: 0.2910
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  120 / 1001   |   elapsed:  146.01 s (MODEL)
+                           Mean reward: 520.49
+                   Mean episode length: 110.96
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0576
+                 Mean episode gripper_box: 0.1835
+           Mean episode robot_target_qpos: 0.2892
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  140 / 1001   |   elapsed:  170.35 s (MODEL)
+                           Mean reward: 562.19
+                   Mean episode length: 116.96
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0651
+                 Mean episode gripper_box: 0.1991
+           Mean episode robot_target_qpos: 0.2874
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  160 / 1001   |   elapsed:  194.69 s (MODEL)
+                           Mean reward: 617.73
+                   Mean episode length: 122.95
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0727
+                 Mean episode gripper_box: 0.2147
+           Mean episode robot_target_qpos: 0.2856
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  180 / 1001   |   elapsed:  219.02 s (MODEL)
+                           Mean reward: 651.74
+                   Mean episode length: 128.95
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0803
+                 Mean episode gripper_box: 0.2303
+           Mean episode robot_target_qpos: 0.2838
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  200 / 1001   |   elapsed:  243.36 s (MODEL)
+                           Mean reward: 693.20
+                   Mean episode length: 134.94
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0879
+                 Mean episode gripper_box: 0.2458
+           Mean episode robot_target_qpos: 0.2820
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  220 / 1001   |   elapsed:  267.69 s (MODEL)
+                           Mean reward: 704.17
+                   Mean episode length: 140.93
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.0955
+                 Mean episode gripper_box: 0.2614
+           Mean episode robot_target_qpos: 0.2802
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  240 / 1001   |   elapsed:  292.03 s (MODEL)
+                           Mean reward: 734.42
+                   Mean episode length: 146.93
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.1031
+                 Mean episode gripper_box: 0.2770
+           Mean episode robot_target_qpos: 0.2784
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  260 / 1001   |   elapsed:  316.36 s (MODEL)
+                           Mean reward: 776.43
+                   Mean episode length: 150.00
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.1107
+                 Mean episode gripper_box: 0.2926
+           Mean episode robot_target_qpos: 0.2766
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  280 / 1001   |   elapsed:  340.70 s (MODEL)
+                           Mean reward: 774.04
+                   Mean episode length: 150.00
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.1183
+                 Mean episode gripper_box: 0.3082
+           Mean episode robot_target_qpos: 0.2748
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  300 / 1001   |   elapsed:  365.03 s (MODEL)
+                           Mean reward: 786.41
+                   Mean episode length: 150.00
+                       Mean action std: 2.600
+                  Mean episode box_target: 0.1259
+                 Mean episode gripper_box: 0.3238
+           Mean episode robot_target_qpos: 0.2730
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  320 / 1001   |   elapsed:  389.37 s (MODEL)
+                           Mean reward: 832.33
+                   Mean episode length: 150.00
+                       Mean action std: 1.524
+                  Mean episode box_target: 0.1335
+                 Mean episode gripper_box: 0.3394
+           Mean episode robot_target_qpos: 0.2712
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  340 / 1001   |   elapsed:  413.71 s (MODEL)
+                           Mean reward: 859.30
+                   Mean episode length: 150.00
+                       Mean action std: 1.513
+                  Mean episode box_target: 0.1411
+                 Mean episode gripper_box: 0.3549
+           Mean episode robot_target_qpos: 0.2694
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  360 / 1001   |   elapsed:  438.04 s (MODEL)
+                           Mean reward: 886.90
+                   Mean episode length: 150.00
+                       Mean action std: 1.502
+                  Mean episode box_target: 0.1487
+                 Mean episode gripper_box: 0.3705
+           Mean episode robot_target_qpos: 0.2676
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  380 / 1001   |   elapsed:  462.38 s (MODEL)
+                           Mean reward: 864.39
+                   Mean episode length: 150.00
+                       Mean action std: 1.491
+                  Mean episode box_target: 0.1563
+                 Mean episode gripper_box: 0.3861
+           Mean episode robot_target_qpos: 0.2658
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  400 / 1001   |   elapsed:  486.71 s (MODEL)
+                           Mean reward: 908.74
+                   Mean episode length: 150.00
+                       Mean action std: 1.480
+                  Mean episode box_target: 0.1638
+                 Mean episode gripper_box: 0.4017
+           Mean episode robot_target_qpos: 0.2640
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  420 / 1001   |   elapsed:  511.05 s (MODEL)
+                           Mean reward: 910.51
+                   Mean episode length: 150.00
+                       Mean action std: 1.469
+                  Mean episode box_target: 0.1714
+                 Mean episode gripper_box: 0.4173
+           Mean episode robot_target_qpos: 0.2622
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  440 / 1001   |   elapsed:  535.38 s (MODEL)
+                           Mean reward: 943.57
+                   Mean episode length: 150.00
+                       Mean action std: 1.458
+                  Mean episode box_target: 0.1790
+                 Mean episode gripper_box: 0.4329
+           Mean episode robot_target_qpos: 0.2604
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  460 / 1001   |   elapsed:  559.72 s (MODEL)
+                           Mean reward: 902.61
+                   Mean episode length: 150.00
+                       Mean action std: 1.447
+                  Mean episode box_target: 0.1866
+                 Mean episode gripper_box: 0.4484
+           Mean episode robot_target_qpos: 0.2586
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  480 / 1001   |   elapsed:  584.06 s (MODEL)
+                           Mean reward: 928.46
+                   Mean episode length: 150.00
+                       Mean action std: 1.436
+                  Mean episode box_target: 0.1942
+                 Mean episode gripper_box: 0.4640
+           Mean episode robot_target_qpos: 0.2568
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  500 / 1001   |   elapsed:  608.39 s (MODEL)
+                           Mean reward: 929.94
+                   Mean episode length: 150.00
+                       Mean action std: 1.425
+                  Mean episode box_target: 0.2018
+                 Mean episode gripper_box: 0.4796
+           Mean episode robot_target_qpos: 0.2550
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  520 / 1001   |   elapsed:  632.73 s (MODEL)
+                           Mean reward: 978.28
+                   Mean episode length: 150.00
+                       Mean action std: 1.414
+                  Mean episode box_target: 0.2094
+                 Mean episode gripper_box: 0.4952
+           Mean episode robot_target_qpos: 0.2532
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  540 / 1001   |   elapsed:  657.06 s (MODEL)
+                           Mean reward: 980.18
+                   Mean episode length: 150.00
+                       Mean action std: 1.403
+                  Mean episode box_target: 0.2170
+                 Mean episode gripper_box: 0.5108
+           Mean episode robot_target_qpos: 0.2514
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  560 / 1001   |   elapsed:  681.40 s (MODEL)
+                           Mean reward: 957.52
+                   Mean episode length: 150.00
+                       Mean action std: 1.392
+                  Mean episode box_target: 0.2246
+                 Mean episode gripper_box: 0.5264
+           Mean episode robot_target_qpos: 0.2497
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  580 / 1001   |   elapsed:  705.73 s (MODEL)
+                           Mean reward: 974.93
+                   Mean episode length: 150.00
+                       Mean action std: 1.381
+                  Mean episode box_target: 0.2322
+                 Mean episode gripper_box: 0.5419
+           Mean episode robot_target_qpos: 0.2479
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  600 / 1001   |   elapsed:  730.07 s (MODEL)
+                           Mean reward: 984.37
+                   Mean episode length: 150.00
+                       Mean action std: 1.370
+                  Mean episode box_target: 0.2398
+                 Mean episode gripper_box: 0.5575
+           Mean episode robot_target_qpos: 0.2461
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  620 / 1001   |   elapsed:  754.41 s (MODEL)
+                           Mean reward: 990.88
+                   Mean episode length: 150.00
+                       Mean action std: 1.359
+                  Mean episode box_target: 0.2474
+                 Mean episode gripper_box: 0.5731
+           Mean episode robot_target_qpos: 0.2443
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  640 / 1001   |   elapsed:  778.74 s (MODEL)
+                           Mean reward: 1002.29
+                   Mean episode length: 150.00
+                       Mean action std: 1.348
+                  Mean episode box_target: 0.2550
+                 Mean episode gripper_box: 0.5887
+           Mean episode robot_target_qpos: 0.2425
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  660 / 1001   |   elapsed:  803.08 s (MODEL)
+                           Mean reward: 1009.52
+                   Mean episode length: 150.00
+                       Mean action std: 1.337
+                  Mean episode box_target: 0.2625
+                 Mean episode gripper_box: 0.6043
+           Mean episode robot_target_qpos: 0.2407
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  680 / 1001   |   elapsed:  827.41 s (MODEL)
+                           Mean reward: 1004.14
+                   Mean episode length: 150.00
+                       Mean action std: 1.326
+                  Mean episode box_target: 0.2701
+                 Mean episode gripper_box: 0.6199
+           Mean episode robot_target_qpos: 0.2389
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  700 / 1001   |   elapsed:  851.75 s (MODEL)
+                           Mean reward: 1006.57
+                   Mean episode length: 150.00
+                       Mean action std: 1.315
+                  Mean episode box_target: 0.2777
+                 Mean episode gripper_box: 0.6355
+           Mean episode robot_target_qpos: 0.2371
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  720 / 1001   |   elapsed:  876.08 s (MODEL)
+                           Mean reward: 1012.27
+                   Mean episode length: 150.00
+                       Mean action std: 1.304
+                  Mean episode box_target: 0.2853
+                 Mean episode gripper_box: 0.6510
+           Mean episode robot_target_qpos: 0.2353
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  740 / 1001   |   elapsed:  900.42 s (MODEL)
+                           Mean reward: 1028.25
+                   Mean episode length: 150.00
+                       Mean action std: 1.293
+                  Mean episode box_target: 0.2929
+                 Mean episode gripper_box: 0.6666
+           Mean episode robot_target_qpos: 0.2335
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  760 / 1001   |   elapsed:  924.76 s (MODEL)
+                           Mean reward: 1038.58
+                   Mean episode length: 150.00
+                       Mean action std: 1.282
+                  Mean episode box_target: 0.3005
+                 Mean episode gripper_box: 0.6822
+           Mean episode robot_target_qpos: 0.2317
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  780 / 1001   |   elapsed:  949.09 s (MODEL)
+                           Mean reward: 1028.05
+                   Mean episode length: 150.00
+                       Mean action std: 1.271
+                  Mean episode box_target: 0.3081
+                 Mean episode gripper_box: 0.6978
+           Mean episode robot_target_qpos: 0.2299
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  800 / 1001   |   elapsed:  973.43 s (MODEL)
+                           Mean reward: 1040.07
+                   Mean episode length: 150.00
+                       Mean action std: 1.260
+                  Mean episode box_target: 0.3157
+                 Mean episode gripper_box: 0.7134
+           Mean episode robot_target_qpos: 0.2281
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  820 / 1001   |   elapsed:  997.76 s (MODEL)
+                           Mean reward: 1037.25
+                   Mean episode length: 150.00
+                       Mean action std: 1.249
+                  Mean episode box_target: 0.3233
+                 Mean episode gripper_box: 0.7290
+           Mean episode robot_target_qpos: 0.2263
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  840 / 1001   |   elapsed: 1022.10 s (MODEL)
+                           Mean reward: 1040.77
+                   Mean episode length: 150.00
+                       Mean action std: 1.238
+                  Mean episode box_target: 0.3309
+                 Mean episode gripper_box: 0.7445
+           Mean episode robot_target_qpos: 0.2245
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  860 / 1001   |   elapsed: 1046.43 s (MODEL)
+                           Mean reward: 1047.60
+                   Mean episode length: 150.00
+                       Mean action std: 1.227
+                  Mean episode box_target: 0.3385
+                 Mean episode gripper_box: 0.7601
+           Mean episode robot_target_qpos: 0.2227
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  880 / 1001   |   elapsed: 1070.77 s (MODEL)
+                           Mean reward: 1047.63
+                   Mean episode length: 150.00
+                       Mean action std: 1.216
+                  Mean episode box_target: 0.3461
+                 Mean episode gripper_box: 0.7757
+           Mean episode robot_target_qpos: 0.2209
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  900 / 1001   |   elapsed: 1095.10 s (MODEL)
+                           Mean reward: 1051.60
+                   Mean episode length: 150.00
+                       Mean action std: 1.205
+                  Mean episode box_target: 0.3537
+                 Mean episode gripper_box: 0.7913
+           Mean episode robot_target_qpos: 0.2191
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  920 / 1001   |   elapsed: 1119.44 s (MODEL)
+                           Mean reward: 1052.93
+                   Mean episode length: 150.00
+                       Mean action std: 1.195
+                  Mean episode box_target: 0.3613
+                 Mean episode gripper_box: 0.8069
+           Mean episode robot_target_qpos: 0.2173
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  940 / 1001   |   elapsed: 1143.78 s (MODEL)
+                           Mean reward: 1053.34
+                   Mean episode length: 150.00
+                       Mean action std: 1.184
+                  Mean episode box_target: 0.3688
+                 Mean episode gripper_box: 0.8225
+           Mean episode robot_target_qpos: 0.2155
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  960 / 1001   |   elapsed: 1168.11 s (MODEL)
+                           Mean reward: 1055.86
+                   Mean episode length: 150.00
+                       Mean action std: 1.173
+                  Mean episode box_target: 0.3764
+                 Mean episode gripper_box: 0.8381
+           Mean episode robot_target_qpos: 0.2137
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration  980 / 1001   |   elapsed: 1192.45 s (MODEL)
+                           Mean reward: 1057.32
+                   Mean episode length: 150.00
+                       Mean action std: 1.162
+                  Mean episode box_target: 0.3840
+                 Mean episode gripper_box: 0.8536
+           Mean episode robot_target_qpos: 0.2119
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration 1000 / 1001   |   elapsed: 1216.78 s (MODEL)
+                           Mean reward: 1058.84
+                   Mean episode length: 150.00
+                       Mean action std: 1.151
+                  Mean episode box_target: 0.3916
+                 Mean episode gripper_box: 0.8692
+           Mean episode robot_target_qpos: 0.2101
+             Mean episode no_floor_collision: 0.9920
+--------------------------------------------------------------------------------
+Learning iteration 1001 / 1001   |   elapsed: 1218.00 s (MODEL)
+                           Mean reward: 1058.91
+                   Mean episode length: 150.00
+                       Mean action std: 1.150
+                  Mean episode box_target: 0.3920
+                 Mean episode gripper_box: 0.8700
+           Mean episode robot_target_qpos: 0.2100
+             Mean episode no_floor_collision: 0.9920
+================================================================================
+МОДЕЛЬНАЯ длительность: 1218 c; конечный Mean reward: 1058.91
+================================================================================
