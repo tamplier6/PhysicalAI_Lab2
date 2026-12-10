@@ -1,6 +1,6 @@
 ﻿Эксперимент;Изменения в коде;Команда запуска;num_envs;max_iters;mean_reward;SR (k/10);Время обучения (с);Поведение;Δ mean_reward;Δ SR (п.п.);Статус;Источник
-baseline;—;python3 train.py --exp_name baseline;4096;1001;;;;;;;
-num_envs_2048;—;python3 train.py --num_envs 2048 --exp_name num_envs_2048;2048;1001;;;;;;;
-box_target_strong;box_target = 40.0;python3 train.py --exp_name box_target_strong --reward_preset box_target_strong;4096;1001;;;;;;;
-qpos_strong;robot_target_qpos = 30.0;python3 train.py --exp_name qpos_strong --reward_preset qpos_strong;4096;1001;;;;;;;
-box_target_half;box_target = 4.0;python3 train.py --exp_name box_target_half --reward_preset box_target_half;4096;1001;;;;;;;
+baseline;—;python3 train.py --exp_name baseline;4096;1001;1348,62;9/10;1241;9/10 эпизодов завершились доставкой куба до цели.;—;—;учебный набор результатов;"examples/пример_сводной_таблицы.csv; README.md"
+num_envs_2048;—;python3 train.py --num_envs 2048 --exp_name num_envs_2048;2048;1001;1027,34;7/10;752;"Успешная доставка в 7/10 эпизодов; результат ниже baseline.";-321,28;-20;учебный набор результатов;"examples/пример_сводной_таблицы.csv; README.md"
+box_target_strong;box_target = 40.0;python3 train.py --exp_name box_target_strong --reward_preset box_target_strong;4096;1001;1261,83;8/10;1280;"Доставка выполнена в 8/10 эпизодов; усиление компоненты не улучшило SR.";-86,79;-10;учебный набор результатов;"examples/пример_сводной_таблицы.csv; README.md"
+qpos_strong;robot_target_qpos = 30.0;python3 train.py --exp_name qpos_strong --reward_preset qpos_strong;4096;1001;4487,16;0/10;1112;"0/10 успешных доставок при максимальном mean_reward; стимул сохранения позы доминирует.";3138,54;-90;учебный набор результатов;"examples/пример_сводной_таблицы.csv; README.md"
+box_target_half;box_target = 4.0;python3 train.py --exp_name box_target_half --reward_preset box_target_half;4096;1001;1058,91;6/10;1218;Доставка выполнена в 6/10 эпизодов при уменьшенном весе box_target.;-289,71;-30;учебный набор результатов;"examples/пример_сводной_таблицы.csv; README.md"

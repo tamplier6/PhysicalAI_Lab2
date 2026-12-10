@@ -1,0 +1,107 @@
+[
+  {
+    "experiment": "baseline",
+    "results_kind": "generated_dataset",
+    "training": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "final_mean_reward": 1348.62,
+      "duration_seconds": 1241
+    },
+    "inference": {
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "success_threshold_m": 0.05
+    },
+    "delta": {
+      "mean_reward": 0.0,
+      "sr_percentage_points": 0
+    },
+    "source": "examples/пример_сводной_таблицы.csv, examples/пример_оценки_по_эпизодам.csv"
+  },
+  {
+    "experiment": "num_envs_2048",
+    "results_kind": "generated_dataset",
+    "training": {
+      "num_envs": 2048,
+      "max_iters": 1001,
+      "final_mean_reward": 1027.34,
+      "duration_seconds": 752
+    },
+    "inference": {
+      "episodes": 10,
+      "successes": 7,
+      "success_rate": 0.7,
+      "success_threshold_m": 0.05
+    },
+    "delta": {
+      "mean_reward": -321.28,
+      "sr_percentage_points": -20
+    },
+    "source": "examples/пример_сводной_таблицы.csv, examples/пример_оценки_по_эпизодам.csv"
+  },
+  {
+    "experiment": "box_target_strong",
+    "results_kind": "generated_dataset",
+    "training": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "final_mean_reward": 1261.83,
+      "duration_seconds": 1280
+    },
+    "inference": {
+      "episodes": 10,
+      "successes": 8,
+      "success_rate": 0.8,
+      "success_threshold_m": 0.05
+    },
+    "delta": {
+      "mean_reward": -86.79,
+      "sr_percentage_points": -10
+    },
+    "source": "examples/пример_сводной_таблицы.csv, examples/пример_оценки_по_эпизодам.csv"
+  },
+  {
+    "experiment": "qpos_strong",
+    "results_kind": "generated_dataset",
+    "training": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "final_mean_reward": 4487.16,
+      "duration_seconds": 1112
+    },
+    "inference": {
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "success_threshold_m": 0.05
+    },
+    "delta": {
+      "mean_reward": 3138.54,
+      "sr_percentage_points": -90
+    },
+    "source": "examples/пример_сводной_таблицы.csv, examples/пример_оценки_по_эпизодам.csv"
+  },
+  {
+    "experiment": "box_target_half",
+    "results_kind": "generated_dataset",
+    "training": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "final_mean_reward": 1058.91,
+      "duration_seconds": 1218
+    },
+    "inference": {
+      "episodes": 10,
+      "successes": 6,
+      "success_rate": 0.6,
+      "success_threshold_m": 0.05
+    },
+    "delta": {
+      "mean_reward": -289.71,
+      "sr_percentage_points": -30
+    },
+    "source": "examples/пример_сводной_таблицы.csv, examples/пример_оценки_по_эпизодам.csv"
+  }
+]

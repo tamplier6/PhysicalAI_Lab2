@@ -1,3 +1,4 @@
+"""Проверки функций контроля результатов без запуска MuJoCo."""
 import csv
 import json
 import sys
@@ -25,7 +26,7 @@ class ArtifactTests(unittest.TestCase):
             self.assertEqual(len(result), 5)
             self.assertTrue(all(r['mean_reward'] == '' for r in result))
             self.assertTrue(all(r['SR (k/10)'] == '' for r in result))
-            self.assertTrue((root/'results/observations.csv').exists())
+            self.assertTrue((root/'results/observations_real.csv').exists())
 
     def test_training_log_fallback(self):
         with tempfile.TemporaryDirectory() as td:

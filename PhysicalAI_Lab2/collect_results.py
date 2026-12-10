@@ -1,8 +1,8 @@
 """Сводная таблица по фактически существующим журналам и чекпоинтам.
 
 Скрипт не создаёт результаты обучения: отсутствующие метрики остаются пустыми,
-а статус отражает реально найденные артефакты. Демонстрационный набор хранится
-отдельно в examples/ и никогда не подмешивается сюда.
+а статус отражает реально найденные артефакты. Сводка реальных запусков сохраняется в results/observations_real.csv;
+results/observations.csv создаётся отдельно из учебного набора sync_report_results.py.
 """
 
 import csv
@@ -82,7 +82,7 @@ def fraction_sr(text):
 
 def collect(root=Path('.')):
     root = Path(root)
-    result_file = root/'results'/'observations.csv'
+    result_file = root/'results'/'observations_real.csv'
     result_file.parent.mkdir(parents=True, exist_ok=True)
     rows = []
     for name, change, command, expected_envs, expected_iters, preset in RUNS:

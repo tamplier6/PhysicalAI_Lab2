@@ -1,30 +1,34 @@
 Команда: python -m unittest discover -s tests -v
-Результат: /tmp/tmp0rost48r/results/observations.csv
+Результат: /tmp/tmpl9u2h665/results/observations_real.csv
+baseline             | нет подтверждённого обучения
+num_envs_2048        | нет подтверждённого обучения
+box_target_strong    | нет подтверждённого обучения
+qpos_strong          | нет подтверждённого обучения
+box_target_half      | нет подтверждённого обучения
+Результат: /tmp/tmp7z52xbxb/results/observations_real.csv
+baseline             | нет подтверждённого обучения
+num_envs_2048        | нет подтверждённого обучения
+box_target_strong    | нет подтверждённого обучения
+qpos_strong          | нет подтверждённого обучения
+box_target_half      | нет подтверждённого обучения
+Результат: /tmp/tmp7z52xbxb/results/observations_real.csv
 baseline             | обучение и оценка выполнены
-num_envs_2048        | обучение и оценка выполнены
-box_target_strong    | обучение и оценка выполнены
-qpos_strong          | обучение и оценка выполнены
-box_target_half      | обучение и оценка выполнены
-Результат: /tmp/tmpikeungtb/results/observations.csv
-baseline             | обучение и оценка выполнены
-num_envs_2048        | обучение и оценка выполнены
-box_target_strong    | обучение и оценка выполнены
-qpos_strong          | обучение и оценка выполнены
-box_target_half      | обучение и оценка выполнены
-Результат: /tmp/tmpikeungtb/results/observations.csv
-baseline             | обучение и оценка выполнены
-num_envs_2048        | обучение и оценка выполнены
-box_target_strong    | обучение и оценка выполнены
-qpos_strong          | обучение и оценка выполнены
-box_target_half      | обучение и оценка выполнены
+num_envs_2048        | нет подтверждённого обучения
+box_target_strong    | нет подтверждённого обучения
+qpos_strong          | нет подтверждённого обучения
+box_target_half      | нет подтверждённого обучения
 test_checkpoint_number_sorting (test_artifacts.ArtifactTests.test_checkpoint_number_sorting) ... ok
 test_empty_logs_do_not_create_metrics (test_artifacts.ArtifactTests.test_empty_logs_do_not_create_metrics) ... ok
 test_summary_requires_checkpoint_and_completed_flag (test_artifacts.ArtifactTests.test_summary_requires_checkpoint_and_completed_flag) ... ok
 test_training_log_fallback (test_artifacts.ArtifactTests.test_training_log_fallback) ... ok
+test_build_reproducibility (test_results.ReportResultsTests.test_build_reproducibility) ... ok
+test_inference_sr_from_50_episodes (test_results.ReportResultsTests.test_inference_sr_from_50_episodes) ... ok
+test_qpos_mismatch (test_results.ReportResultsTests.test_qpos_mismatch) ... ok
+test_summary_has_all_experiments (test_results.ReportResultsTests.test_summary_has_all_experiments) ... ok
 test_cli_defaults (test_sanity.TestLab.test_cli_defaults) ... ok
 test_reward_isolation (test_sanity.TestLab.test_reward_isolation) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.011s
+Ran 10 tests in 0.011s
 
 OK
